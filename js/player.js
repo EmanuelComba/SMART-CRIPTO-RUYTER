@@ -47,7 +47,7 @@ function() {
                     },
                     "id": "6907e3d3f19aad22a5579955_8fc62639",
                     "range": {
-                        "start": 0,
+                        "start": 525,
                         "finish": 612
                     },
                     "type": "below_button",
